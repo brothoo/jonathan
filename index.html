@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Formulir Pendaftaran</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="form-container">
+    <h2>Formulir Pendaftaran</h2>
+    <form id="regForm">
+      <label>Nama Lengkap:
+        <input type="text" name="nama" id="nama" required>
+      </label>
+      <label>Umur:
+        <input type="number" name="umur" id="umur" required min="1">
+      </label>
+      <label>Profesi:
+        <input type="text" name="profesi" id="profesi" required>
+      </label>
+      <label>Alamat Rumah:
+        <textarea name="alamat" id="alamat" rows="3" required></textarea>
+      </label>
+      <button type="submit">Submit</button>
+    </form>
+    <div id="hasil"></div>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
